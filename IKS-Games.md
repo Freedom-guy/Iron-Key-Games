@@ -1,7 +1,3 @@
-Here's a README that matches that description. During step 11, open \*\*`README.md`\*\* in the repo folder with Notepad, delete everything, paste this, and save:
-
-
-
 ```markdown
 
 <p align="center">
@@ -56,7 +52,7 @@ This repository holds every game used by \*\*Iron-Key-Games\*\*, our Discord bot
 
 
 
-\- \*\*On the website:\*\* open the \[game library](https://YOUR-USERNAME.github.io/Iron-Key-Games/), search or pick a category, and click a game.
+\- \*\*On the website:\*\* open the \[game library](https://Freedom-guy.github.io/Iron-Key-Games/), search or pick a category, and click a game.
 
 \- \*\*On Discord:\*\* use `/game` to find a game, `/browse` to explore, or check the daily \*\*Game of the Day\*\* post.
 
@@ -109,8 +105,4 @@ All games belong to their original creators. Iron Key Games collects them in one
 <p align="center"><sub>© Iron Key Syndicate</sub></p>
 
 ```
-
-
-
-Before saving, replace both \*\*`YOUR-USERNAME`\*\* with your GitHub username. If the repo is under the summy-org account, that's `summy-org`.
 
